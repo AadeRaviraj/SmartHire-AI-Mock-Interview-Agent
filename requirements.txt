@@ -1,0 +1,8 @@
+streamlit
+ollama
+openai-whisper
+pyttsx3
+pypdf2
+soundfile
+numpy
+scipy
